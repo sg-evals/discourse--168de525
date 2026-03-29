@@ -87,7 +87,7 @@
     "messageformat": "0.1.5",
     "pretender": "^3.4.7",
     "pretty-text": "1.0.0",
-    "qunit": "^2.19.4",
+    "qunit": "^2.25.0",
     "qunit-dom": "^2.0.0",
     "sass": "^1.58.3",
     "select-kit": "1.0.0",
